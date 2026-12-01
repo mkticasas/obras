@@ -17,8 +17,8 @@ jobs:
           import json, urllib.request, os, sys
           from datetime import datetime, timezone
 
-          SB_URL = "https://xwnbieookrbdcxaydjdo.supabase.co"
-          SB_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inh3bmJpZW9va3JiZGN4YXlkamRvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg3Njg4MTIsImV4cCI6MjA5NDM0NDgxMn0.YCHvH5bKjjatzzRcu6Efz95LSM9hNBEqxaajQZYKWbs"
+          SB_URL = "https://mqdhavyaeujufhlqdlfg.supabase.co"
+          SB_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1xZGhhdnlhZXVqdWZobHFkbGZnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzk5NDg0OTUsImV4cCI6MjA5NTUyNDQ5NX0.bmlsVIXzQ1H-R4CEVZJzg_8TXygBsSQ57GOteBKqLHE"
 
           # Fetch state from Supabase
           req = urllib.request.Request(

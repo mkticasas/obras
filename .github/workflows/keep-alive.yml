@@ -25,8 +25,8 @@ jobs:
       #    Este passo é o crítico: se ele falhar, o workflow falha.
       - name: Ping Supabase
         env:
-          SB_URL: https://xwnbieookrbdcxaydjdo.supabase.co
-          SB_KEY: ${{ secrets.SUPABASE_KEY }}
+          SB_URL: https://mqdhavyaeujufhlqdlfg.supabase.co
+          SB_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1xZGhhdnlhZXVqdWZobHFkbGZnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzk5NDg0OTUsImV4cCI6MjA5NTUyNDQ5NX0.bmlsVIXzQ1H-R4CEVZJzg_8TXygBsSQ57GOteBKqLHE
         run: |
           CODE=$(curl -s -o /tmp/resposta.txt -w "%{http_code}" \
             "$SB_URL/rest/v1/kanban_obras?select=id&limit=1" \
